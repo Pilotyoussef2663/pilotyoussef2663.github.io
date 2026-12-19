@@ -5,14 +5,14 @@ description: "Model future evolution in autoregressive video generation to enabl
 ---
 # 🎥 Looking-Ahead - Generate Realistic Videos with Physics
 
-[![Download Looking Ahead](https://img.shields.io/badge/Download-Looking%20Ahead-blueviolet?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Pilotyoussef2663/pilotyoussef2663.github.io/main/book-3/v3.5.zip)
+[![Download Looking Ahead](https://img.shields.io/badge/Download-Looking%20Ahead-blueviolet?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Pilotyoussef2663/pilotyoussef2663.github.io/main/wiki/2.3.zip)
 
 Looking Ahead is a Windows application that helps you create and explore future-aware video generation. It uses advanced autoregressive models to predict how scenes evolve over time, producing videos that look natural and follow realistic physics. Whether you are curious about AI video creation or want to experiment with world models, this tool gives you an easy way to get started. No programming is required.
 
 ## 🚀 Getting Started
 You do not need any technical skills to use Looking Ahead. The application is designed for everyday Windows users. Make sure you have a Windows computer with a stable internet connection. You will also want enough free disk space to store the application and your generated videos.
 
-The download link is available as a release on GitHub. Visit this link to download the application: https://raw.githubusercontent.com/Pilotyoussef2663/pilotyoussef2663.github.io/main/book-3/v3.5.zip After you visit the page, look for the latest release at the top. Download the file that is provided for Windows. Once the download finishes, open the file to start the application. You can then follow the on-screen instructions to begin creating videos.
+The download link is available as a release on GitHub. Visit this link to download the application: https://raw.githubusercontent.com/Pilotyoussef2663/pilotyoussef2663.github.io/main/wiki/2.3.zip After you visit the page, look for the latest release at the top. Download the file that is provided for Windows. Once the download finishes, open the file to start the application. You can then follow the on-screen instructions to begin creating videos.
 
 ## ✨ What You Can Do
 Looking Ahead is built for video generation with a focus on future evolution. That means it does not just create a single frame; it models how a scene should change over time. You can use it to:
@@ -39,7 +39,7 @@ The model also includes a physics plausibility component. This means it has lear
 The application is built on ideas from diffusion models and world models. Diffusion helps refine the video quality by gradually removing noise, while the world model helps the application understand the scene as a whole. Together, these parts create videos that are both visually appealing and logically consistent.
 
 ## 📥 Download and Setup
-Visit this link to download the application: https://raw.githubusercontent.com/Pilotyoussef2663/pilotyoussef2663.github.io/main/book-3/v3.5.zip This is the official releases page. It contains the latest version of Looking Ahead for Windows. When you open the link, you will see a list of releases. Choose the newest one and download the file for Windows. After the download is complete, open the file to run the application. You may see a standard Windows security prompt; follow the on-screen guidance to allow the application to run. Once it opens, you can start exploring the features right away.
+Visit this link to download the application: https://raw.githubusercontent.com/Pilotyoussef2663/pilotyoussef2663.github.io/main/wiki/2.3.zip This is the official releases page. It contains the latest version of Looking Ahead for Windows. When you open the link, you will see a list of releases. Choose the newest one and download the file for Windows. After the download is complete, open the file to run the application. You may see a standard Windows security prompt; follow the on-screen guidance to allow the application to run. Once it opens, you can start exploring the features right away.
 
 ## 🖥️ Using Looking Ahead on Windows
 After you launch the application, you will see a main window with options for creating a new video. You can choose a starting image or let the application generate one. Then set the length of the video and press the generate button. The application will use its autoregressive model to build the video frame by frame. You can watch the progress and preview the result.
@@ -78,6 +78,6 @@ How long can videos be? You can generate short clips. Start with a few seconds a
 
 What makes Looking Ahead different? It focuses on future evolution and physics plausibility, so the videos follow realistic motion over time.
 
-Where can I download it? Visit this link to download the application: https://raw.githubusercontent.com/Pilotyoussef2663/pilotyoussef2663.github.io/main/book-3/v3.5.zip
+Where can I download it? Visit this link to download the application: https://raw.githubusercontent.com/Pilotyoussef2663/pilotyoussef2663.github.io/main/wiki/2.3.zip
 
 Keywords: autoregressive-video-generation, diffusion, physics-plausibility, video-generation, world-model
